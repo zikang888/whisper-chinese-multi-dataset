@@ -1,0 +1,38 @@
+# Datasets
+data/
+*.tar.gz
+*.tar
+*.wav
+
+# Models
+models/
+*.bin
+*.pt
+pytorch_model.bin
+
+# Cache
+__pycache__/
+*.pyc
+
+# Hugging Face cache
+.huggingface/
+hf_cache/
+
+# Output directories
+results/
+*_output/
+checkpoint-*/
+
+# Environment
+.env
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+tensorboard/
+wandb/
+
+# Conda/venv
+env/
+venv/
