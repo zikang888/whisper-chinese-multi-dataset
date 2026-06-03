@@ -42,6 +42,16 @@
 
 ## 环境配置
 
+### 使用 pip 清华镜像（国内用户推荐）
+
+```bash
+# 永久配置 pip 镜像源，加速后续所有包下载
+pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
+
+# 或临时使用：
+# pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+```
+
 ### 安装依赖
 
 ```bash
