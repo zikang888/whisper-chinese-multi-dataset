@@ -44,8 +44,10 @@
 
 ### 安装依赖
 
+使用清华镜像加速下载：
+
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
 ```
 
 ### 环境变量
